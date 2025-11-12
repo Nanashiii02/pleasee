@@ -282,8 +282,8 @@ class WeatherPageState extends State<WeatherPage> {
         children: [
           Text(
             _city,
-            style: TextStyle(
-              color: Colors.white.withOpacity(0.9),
+            style: const TextStyle(
+              color: Color.fromRGBO(255, 255, 255, 0.9),
               fontSize: 32,
               fontWeight: FontWeight.bold,
             ),
@@ -410,7 +410,7 @@ class WeatherPageState extends State<WeatherPage> {
       margin: const EdgeInsets.only(right: 10),
       padding: const EdgeInsets.all(8.0),
       decoration: BoxDecoration(
-        color: isSelected ? Colors.white.withOpacity(0.15) : Colors.transparent,
+        color: isSelected ? const Color.fromRGBO(255, 255, 255, 0.15) : Colors.transparent,
         borderRadius: BorderRadius.circular(15.0),
       ),
       child: Column(
